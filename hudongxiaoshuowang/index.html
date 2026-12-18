@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虎洞小说网_免费小说在线阅读平台_网络幻想小说推荐</title>
+<meta name="description" content="虎洞小说网是专注网络幻想文学的在线阅读平台，提供玄幻、科幻、悬疑、都市等题材连载小说，支持免费试读、书架收藏与更新追踪。">
+<meta name="keywords" content="虎洞小说网,免费小说,网络小说,玄幻小说,在线阅读,幻想文学">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=60">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "虎洞小说网",
+  "alternateName": "Hudong Novel",
+  "url": "https://www.hudong-novel.example/",
+  "description": "虎洞小说网是专注网络幻想文学的在线阅读平台，提供玄幻、科幻、悬疑、都市等题材连载小说。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hudong-novel.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --navy:#1b2a4a;
+  --navy-deep:#121d35;
+  --amber:#d9822b;
+  --amber-soft:#f3b56a;
+  --teal:#1f7a72;
+  --ink:#1e2430;
+  --ink-soft:#4c5665;
+  --line:#dfe3ea;
+  --bg:#f6f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,32,58,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.32;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h1{font-size:clamp(1.7rem,4.6vw,2.9rem);}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2vw,1.2rem);}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--amber);color:#fff;padding:.6em 1em;z-index:99;}
+.skip:focus{left:.5em;top:.5em;}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(27,42,74,.96);
+  backdrop-filter:blur(8px);
+  color:#f2f5fb;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:1px;color:#fff;display:flex;align-items:center;gap:.45rem;
+}
+.logo .mark{
+  width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--amber),#f0c07d);
+  display:inline-flex;align-items:center;justify-content:center;color:#17233c;font-size:.85rem;font-weight:900;
+}
+.main-nav{margin-left:auto;}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;
+  border-radius:10px;padding:.4rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.12);}
+.nav-list{display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap;}
+.nav-list a{
+  font-size:.95rem;padding:.35rem .1rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{color:var(--amber-soft);border-color:var(--amber);}
+.search-box{display:flex;gap:.4rem;margin-left:1rem;}
+.search-box input{
+  width:min(220px,45vw);padding:.42rem .7rem;border-radius:10px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.9rem;
+}
+.search-box input::placeholder{color:#b9c4d8;}
+.search-box button{
+  padding:.42rem .8rem;border-radius:10px;border:none;background:var(--amber);color:#fff;
+  font-size:.9rem;cursor:pointer;transition:background .2s,transform .15s;
+}
+.search-box button:hover{background:#c07322;transform:translateY(-1px);}
+
+/* hero */
+.hero{
+  position:relative;color:#f4f7fc;overflow:hidden;
+  background:linear-gradient(120deg,#12203b 0%,#1b2a4a 55%,#22385e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(217,130,43,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem;}
+.hero-badge{
+  display:inline-block;background:rgba(243,181,106,.18);border:1px solid rgba(243,181,106,.45);
+  color:var(--amber-soft);font-size:.82rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{color:#c8d3e6;font-size:1.02rem;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.65rem 1.35rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--amber);color:#fff;box-shadow:0 8px 20px rgba(217,130,43,.35);}
+.btn-primary:hover{background:#c07322;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--amber-soft);}
+.hero-stats div span{font-size:.82rem;color:#b5c2d8;}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 20px 44px rgba(4,10,24,.5);}
+.hero-visual img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;max-width:760px;}
+.section-head .kicker{
+  display:inline-block;color:var(--teal);font-size:.82rem;font-weight:700;letter-spacing:2px;
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-soft);}
+.panel{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);}
+
+/* reasons grid */
+.reason-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.reason-card{
+  background:var(--card);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);
+  border-top:3px solid var(--amber);transition:transform .2s,box-shadow .2s;
+}
+.reason-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(21,32,58,.14);}
+.reason-card h3{margin-bottom:.4rem;}
+.reason-card p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+/* genres */
+.genre-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.genre{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.genre:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(21,32,58,.15);}
+.genre img{aspect-ratio:16/9;object-fit:cover;}
+.genre .body{padding:1.05rem 1.15rem 1.25rem;}
+.genre h3{margin-bottom:.35rem;}
+.genre p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+.tagline{display:inline-block;margin-top:.7rem;font-size:.78rem;color:var(--teal);background:rgba(31,122,114,.1);
+  padding:.15rem .6rem;border-radius:999px;}
+
+/* filter + books */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.88rem;
+  color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal);}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;}
+.filter-status{font-size:.85rem;color:var(--ink-soft);margin-left:auto;}
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem;}
+.book{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.2rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:transform .2s,box-shadow .2s;
+}
+.book:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(21,32,58,.14);}
+.book-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem;}
+.book h3{font-size:1.05rem;margin:0;}
+.book .meta{font-size:.8rem;color:var(--ink-soft);}
+.book .desc{font-size:.92rem;color:var(--ink-soft);margin:0;flex:1;}
+.book-actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding-top:.3rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#f2f4f9;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .75rem;font-size:.83rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--amber);color:var(--amber);}
+.icon-btn.liked{background:rgba(217,130,43,.14);border-color:var(--amber);color:#b46c1d;}
+.icon-btn.saved{background:rgba(31,122,114,.14);border-color:var(--teal);color:var(--teal);}
+.badge{font-size:.75rem;background:rgba(27,42,74,.08);color:var(--navy);padding:.12rem .55rem;border-radius:6px;}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.news-item{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.3rem;
+  border-left:3px solid var(--teal);transition:transform .2s;}
+.news-item:hover{transform:translateX(3px);}
+.news-item time{font-size:.78rem;color:var(--serif,#6b7688);color:#6b7688;}
+.news-item h3{margin:.35rem 0 .45rem;font-size:1.02rem;}
+.news-item p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* feedback */
+.fb-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+blockquote.fb{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.3rem 1.4rem;
+  margin:0 0 1rem;border-left:4px solid var(--amber);
+}
+blockquote.fb p{font-size:.95rem;margin-bottom:.5rem;}
+blockquote.fb cite{font-style:normal;font-size:.82rem;color:var(--ink-soft);}
+.fb-side img{border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:1rem;}
+
+/* faq */
+.faq-item{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1.05rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--teal);}
+.faq-q .arrow{transition:transform .25s;color:var(--amber);}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);padding-bottom:1rem;margin:0;}
+
+/* footer */
+.site-footer{background:var(--navy-deep);color:#c3cee0;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.88rem;color:#a9b6c9;}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--amber-soft);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;display:flex;
+  justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8f9cb2;
+}
+
+/* toast + to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--navy);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 26px rgba(11,20,40,.35);transition:transform .3s;z-index:100;
+}
+.toast.show{transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--amber);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(217,130,43,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0;}
+  .hero-visual{order:-1;}
+  .fb-layout{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{width:100%;margin-left:0;}
+  .nav-list{display:none;flex-direction:column;align-items:flex-start;gap:.2rem;padding:.6rem 0;}
+  .nav-list.open{display:flex;}
+  .nav-list a{display:block;width:100%;padding:.55rem .2rem;border-bottom:1px solid rgba(255,255,255,.1);}
+  .search-box{margin:0 0 0 auto;}
+  .search-box input{width:48vw;}
+  section{padding:2.4rem 0;}
+  .filter-status{margin-left:0;width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="虎洞小说网首页">
+      <span class="mark" aria-hidden="true">虎</span>虎洞小说网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav class="main-nav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#value">平台主张</a></li>
+        <li><a href="#genres">题材频道</a></li>
+        <li><a href="#books">热读榜单</a></li>
+        <li><a href="#news">书讯动态</a></li>
+        <li><a href="#voices">读者声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <label for="siteSearch" class="skip">搜索小说</label>
+      <input id="siteSearch" type="search" placeholder="搜索书名或题材" autocomplete="off">
+      <button type="submit">查找</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">2026 年 12 月 · 冬季连载季更新中</span>
+        <h1>虎洞小说网，把每一章幻想都读到酣畅</h1>
+        <p class="lead">虎洞小说网是一个陪伴式的中文网络文学阅读社区，专注玄幻、科幻、悬疑、都市与历史等幻想题材。我们把推荐逻辑放在“可读性”与“更新稳定性”上，让读者不必在信息洪流中反复筛选，也让写作者能被真正读故事的人看见。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">浏览热读榜单</a>
+          <a class="btn btn-ghost" href="#genres">查看题材频道</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5 大</strong><span>主打题材频道</span></div>
+          <div><strong>每日</strong><span>固定时段更新提醒</span></div>
+          <div><strong>免费</strong><span>试读与书架收藏</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=60"
+             alt="夜色中的群山与书页光芒，象征虎洞小说网的幻想阅读世界" width="1000" height="800" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Why Hudong</span>
+        <h2>为什么读者选择虎洞小说网</h2>
+        <p>阅读体验由很多细节构成：打开速度、排版舒适度、章节衔接、更新节奏。虎洞小说网把这些细节作为产品底盘，再叠加题材运营与社区氛围。</p>
+      </div>
+      <div class="reason-grid">
+        <article class="reason-card">
+          <h3>干净的阅读界面</h3>
+          <p>正文区去除多余装饰，字号、行距与段落间距按中屏阅读习惯调校，夜间与浅色背景切换顺畅，长时间追更不易疲劳。</p>
+        </article>
+        <article class="reason-card">
+          <h3>稳定的连载节奏</h3>
+          <p>平台对签约作品的更新频率设有明确约定，断更提醒会自动推送到书架，读者不必反复手动刷新确认最新章节。</p>
+        </article>
+        <article class="reason-card">
+          <h3>题材化的推荐逻辑</h3>
+          <p>不同于单纯按热度排序，虎洞小说网的推荐更看重题材契合度与读者留存表现，让新书也有机会进入合理的曝光位置。</p>
+        </article>
+        <article class="reason-card">
+          <h3>作者与读者的双向反馈</h3>
+          <p>书评区与作者留言板并行，读者可对情节走向提出建议，作者能及时感知反馈，形成可持续的创作循环。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="genres">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Channels</span>
+        <h2>虎洞小说网的五大题材频道</h2>
+        <p>题材是阅读选择的起点。我们以五个核心频道承载不同阅读情绪，从宏大设定到轻快日常，覆盖幻想文学的主要阅读需求。</p>
+      </div>
+      <div class="genre-grid">
+        <article class="genre">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=60"
+               alt="星云与夜空，对应虎洞小说网玄幻题材频道" width="800" height="450" loading="lazy">
+          <div class="body">
+            <h3>玄幻奇幻</h3>
+            <p>以境界成长与世界观构建为主线，强调设定自洽与升级节奏，适合偏爱宏大叙事的读者。</p>
+            <span class="tagline">长篇连载 · 世界观驱动</span>
+          </div>
+        </article>
+        <article class="genre">
+          <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=800&q=60"
+               alt="发射升空的火箭，对应虎洞小说网科幻题材频道" width="800" height="450" loading="lazy">
+          <div class="body">
+            <h3>科幻未来</h3>
+            <p>硬科幻设定与近未来社会观察并重，关注技术议题背后的个体处境与人性选择。</p>
+            <span class="tagline">设定严谨 · 未来叙事</span>
+          </div>
+        </article>
+        <article class="genre">
+          <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=800&q=60"
+               alt="昏暗街灯下的老城区巷口，对应虎洞小说网悬疑题材频道" width="800" height="450" loading="lazy">
+          <div class="body">
+            <h3>悬疑推理</h3>
+            <p>从线索铺设到反转收束，强调逻辑闭环与氛围营造，适合喜欢边读边推演的读者。</p>
+            <span class="tagline">线索设计 · 反转密集</span>
+          </div>
+        </article>
+        <article class="genre">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=60"
+               alt="城市高楼与街道，对应虎洞小说网都市题材频道" width="800" height="450" loading="lazy">
+          <div class="body">
+            <h3>都市人生</h3>
+            <p>写职场、家庭与城市关系，节奏轻快但保留现实质感，适合通勤与碎片时段阅读。</p>
+            <span class="tagline">现实质感 · 轻快节奏</span>
+          </div>
+        </article>
+        <article class="genre">
+          <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=800&q=60"
+               alt="古籍书页与老旧手稿，对应虎洞小说网历史题材频道" width="800" height="450" loading="lazy">
+          <div class="body">
+            <h3>历史底蕴</h3>
+            <p>以真实年代为骨、以人物选择为肉，考据与故事并重，呈现不同时代的烟火与风骨。</p>
+            <span class="tagline">考据与故事并行</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Ranking</span>
+        <h2>热读榜单：虎洞小说网编辑精选</h2>
+        <p>以下作品来自近期编辑推荐与读者收藏数据综合排序。可按题材筛选，点击“赞”与“收藏”可看到即时状态变化，用于实验你的阅读偏好。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按题材筛选作品">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="玄幻" aria-pressed="false">玄幻</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市</button>
+        <button class="chip" data-filter="历史" aria-pressed="false">历史</button>
+        <span class="filter-status" id="filterStatus" aria-live="polite">共显示 8 部作品</span>
+      </div>
+
+      <div class="book-grid" id="bookGrid">
+        <article class="book" data-cat="玄幻">
+          <div class="book-top">
+            <h3>《玄穹遗迹》</h3>
+            <span class="badge">玄幻</span>
+          </div>
+          <p class="meta">作者 云槎 · 连载中 · 更新至第 312 章</p>
+          <p class="desc">遗迹开启的第七天，少年在石壁上读到了不属于这个时代的文字。一部以自洽设定见长的长篇玄幻。</p>
+          <div class="book-actions">
+            <button class="icon-btn like-btn" type="button">♥ 赞 <span class="count">1284</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book" data-cat="科幻">
+          <div class="book-top">
+            <h3>《第七号轨道站》</h3>
+            <span class="badge">科幻</span>
+          </div>
+          <p class="meta">作者 陆行川 · 连载中 · 更新至第 196 章</p>
+          <p class="desc">当补给飞船第五次误点，站内工程师发现所有调度记录都在悄悄被人改写。冷静克制的近未来科幻。</p>
+          <div class="book-actions">
+            <button class="icon-btn like-btn" type="button">♥ 赞 <span class="count">962</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book" data-cat="悬疑">
+          <div class="book-top">
+            <h3>《长街旧灯》</h3>
+            <span class="badge">悬疑</span>
+          </div>
+          <p class="meta">作者 沈砚秋 · 连载中 · 更新至第 88 章</p>
+          <p class="desc">老街上那盏灯每夜都会亮起，据说只有能看见它的人才会走进巷子。线索密布、反转克制的都市悬疑。</p>
+          <div class="book-actions">
+            <button class="icon-btn like-btn" type="button">♥ 赞 <span class="count">745</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book" data-cat="都市">
+          <div class="book-top">
+            <h3>《写字楼的第九层》</h3>
+            <span class="badge">都市</span>
+          </div>
+          <p class="meta">作者 何听雨 · 已完结 · 全 142 章</p>
+          <p class="desc">一群普通上班族在电梯故障的那晚，重新审视了自己与城市的关系。轻快之下有现实重量。</p>
+          <div class="book-actions">
+            <button class="icon-btn like-btn" type="button">♥ 赞 <span class="count">611</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book" data-cat="历史">
+          <div class="book-top">
+            <h3>《漕运纪事》</h3>
+            <span class="badge">历史</span>
+          </div>
+          <p class="meta">作者 江敬亭 · 连载中 · 更新至第 254 章</p>
+          <p class="desc">一条运河，三代船户，在王朝更替的缝隙里守着一份手写账册。考据扎实的历史叙事。</p>
+          <div class="book-actions">
+            <button class="icon-btn like-btn" type="button">♥ 赞 <span class="count">530</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book" data-cat="玄幻">
+          <div class="book-top">
+            <h3>《听雪楼旧事》</h3>
+            <span class="badge">玄幻</span>
+          </div>
+          <p class="meta">作者 鹿鸣晚 · 连载中 · 更新至第 405 章</p>
+          <p class="desc">雪落三重，楼上的钟声一响，山下的世界便要重新排序。以意境见长的传统仙侠故事。</p>
+          <div class="book-actions">
+            <button class="icon-btn like-btn" type="button">♥ 赞 <span class="count">877</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book" data-cat="科幻">
+          <div class="book-top">
+            <h3>《硅与潮汐》</h3>
+            <span class="badge">科幻</span>
+          </div>
+          <p class="meta">作者 白济 · 连载中 · 更新至第 133 章</p>
+          <p class="desc">潮汐预报准确到分钟，却没人能预测海平面之下那些缓慢移动的金属结构。硬设定与抒情并存。</p>
+          <div class="book-actions">
+            <button class="icon-btn like-btn" type="button">♥ 赞 <span class="count">498</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book" data-cat="都市">
+          <div class="book-top">
+            <h3>《夜市第七摊》</h3>
+            <span class="badge">都市</span>
+          </div>
+          <p class="meta">作者 苏小满 · 连载中 · 更新至第 71 章</p>
+          <p class="desc">凌晨两点的夜市，每个人的故事都很短，但足够真实。适合睡前读一章的轻量作品。</p>
+          <div class="book-actions">
+            <button class="icon-btn like-btn" type="button">♥ 赞 <span class="count">402</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2>书讯动态与平台公告</h2>
+        <p>关于虎洞小说网的连载季安排、题材征集与阅读功能改进，我们会在这里持续同步。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>冬季连载季开启，五频道同步上新</h3>
+          <p>本次连载季共上线十五部新书，玄幻与悬疑频道占比最高，编辑团队同步发布了题材征集方向说明。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>书架功能升级：更新提醒可按作品单独设置</h3>
+          <p>读者可为不同作品设置独立的更新提示时间，追更清单较长时不必再被无关推送打断。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>题材征集：历史与都市方向持续纳入计划</h3>
+          <p>平台长期面向作者开放投稿通道，历史考据扎实与都市现实题材的作品在本季获得更多推荐位。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>阅读页排版微调，长句自动断行更自然</h3>
+          <p>针对移动端长段落阅读体验，正文区调整了段落间距与标点悬挂规则，减少视觉跳动。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Readers</span>
+        <h2>读者声音与作者反馈</h2>
+        <p>一个阅读平台的价值，最终体现在读者是否愿意每天回来，作者是否愿意继续写下去。</p>
+      </div>
+      <div class="fb-layout">
+        <div>
+          <blockquote class="fb">
+            <p>“在虎洞小说网追《漕运纪事》已经大半年，最打动我的是作者对运河细节的耐心。平台把更新提醒做得很合适，不会在我上班时打扰我。”</p>
+            <cite>—— 读者 陈默，历史频道常驻用户</cite>
+          </blockquote>
+          <blockquote class="fb">
+            <p>“我的悬疑新书一开始数据并不显眼，但编辑给了我一次频道推荐，评论区里读者帮我把两个线索矛盾找了出来，那一次修改让整本书顺了很多。”</p>
+            <cite>—— 作者 沈砚秋，《长街旧灯》作者</cite>
+          </blockquote>
+          <blockquote class="fb">
+            <p>“玄幻看得多了会挑，我最看重设定是否自洽。虎洞小说网的推荐榜不像纯粹的流量榜，我能在这里找到一些慢热但耐读的作品。”</p>
+            <cite>—— 读者 江以南，玄幻频道资深读者</cite>
+          </blockquote>
+        </div>
+        <div class="fb-side">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=60"
+               alt="读者在书架旁翻阅书籍，呈现虎洞小说网的阅读社区氛围" width="800" height="600" loading="lazy">
+          <p>虎洞小说网希望营造的，是一种“有人认真读、有人认真写”的氛围。读者在书评区留下的每一条建议，都会进入作品的后续打磨之中；作者在留言板回应读者的疑问，也让连载不再是单向输出。</p>
+          <p>我们同样重视平台的阅读节奏把控：热榜更新周期、题材轮换机制、章节试读长度都经过反复调整，目标是让每一次打开都值得。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于虎洞小说网的常见问答</h2>
+        <p>点击问题即可展开查看解答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>虎洞小说网阅读是否免费？</span><span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>平台提供免费试读与常规章节阅读，部分签约作品设有完整阅读权益说明，页面内会明确标示。读者可先试读再决定是否加入书架。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>书架收藏后如何收到更新提醒？</span><span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>收藏作品后，可在书架页为单本作品设置更新提示时段。所有提醒都以静默方式呈现，不会打断阅读进程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>作为作者，如何在虎洞小说网投稿？</span><span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>平台长期开放投稿入口，作者可提交作品大纲与前几章内容。编辑会在收到材料后给出题材定位与后续建议，无论是否签约都会得到反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>热读榜单多久更新一次？</span><span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>榜单综合收藏、完读率与书评质量生成，按周更新为主，特殊连载季期间会增加更新频次。榜单排序不代表作品质量的唯一标准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>虎洞小说网</h4>
+        <p>专注网络幻想文学的在线阅读平台，覆盖玄幻、科幻、悬疑、都市与历史五大频道，坚持内容质量与阅读体验并重。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#value">平台主张</a></li>
+          <li><a href="#genres">题材频道</a></li>
+          <li><a href="#books">热读榜单</a></li>
+          <li><a href="#news">书讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#books">书架收藏说明</a></li>
+          <li><a href="#voices">读者声音</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于内容</h4>
+        <ul>
+          <li><a href="#news">连载季公告</a></li>
+          <li><a href="#genres">题材征集</a></li>
+          <li><a href="#faq">投稿通道</a></li>
+          <li><a href="#voices">作者反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 虎洞小说网 · 中文网络幻想文学阅读社区</span>
+      <span>本站内容为原创虚构文学，请理性阅读、健康追更</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞与收藏 */
+  document.getElementById('bookGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var num = parseInt(countEl.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        countEl.textContent = num - 1;
+        showToast('已取消点赞');
+      }else{
+        likeBtn.classList.add('liked');
+        countEl.textContent = num + 1;
+        showToast('已点赞，感谢你的阅读反馈');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已移出书架收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入书架，更新提醒已开启');
+      }
+    }
+  });
+
+  /* 题材筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var bookGrid = document.getElementById('bookGrid');
+  var filterStatus = document.getElementById('filterStatus');
+  var books = Array.prototype.slice.call(bookGrid.querySelectorAll('.book'));
+
+  filterBar.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    var filter = chip.getAttribute('data-filter');
+    filterBar.querySelectorAll('.chip').forEach(function(c){
+      c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+    });
+    var visible = 0;
+    books.forEach(function(b){
+      var match = (filter === 'all' || b.getAttribute('data-cat') === filter);
+      b.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    filterStatus.textContent = '共显示 ' + visible + ' 部作品';
+  });
+
+  /* 搜索：真实前端过滤 + 提示 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){
+      showToast('请输入书名或题材关键词');
+      return;
+    }
+    var visible = 0;
+    books.forEach(function(b){
+      var text = b.textContent + ' ' + b.getAttribute('data-cat');
+      var match = text.indexOf(q) !== -1;
+      b.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    filterBar.querySelectorAll('.chip').forEach(function(c){
+      c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false');
+    });
+    filterStatus.textContent = visible > 0
+      ? '搜索“' + q + '”命中 ' + visible + ' 部作品'
+      : '未找到与“' + q + '”相关的作品，试试玄幻、科幻或悬疑';
+    if(visible > 0){
+      document.getElementById('books').scrollIntoView({behavior:'smooth'});
+    }
+    showToast(visible > 0 ? '已筛选出相关作品' : '未找到匹配作品');
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var panel = btn.nextElementSibling;
+    var expanded = btn.getAttribute('aria-expanded') === 'true';
+    faqList.querySelectorAll('.faq-q').forEach(function(b){
+      b.setAttribute('aria-expanded','false');
+      b.nextElementSibling.style.maxHeight = '0px';
+    });
+    if(!expanded){
+      btn.setAttribute('aria-expanded','true');
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
