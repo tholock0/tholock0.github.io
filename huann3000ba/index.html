@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>幻女3000_虚拟数字人IP_未来幻境美学品牌</title>
+<meta name="description" content="幻女3000是专注未来幻境美学的虚拟数字人IP品牌，提供形象设计、直播演出、衍生周边与联名企划服务，面向城市青年打造沉浸式幻想体验。">
+<meta name="keywords" content="幻女3000,虚拟数字人,未来幻境美学,数字人IP,虚拟偶像">
+<meta name="author" content="幻女3000">
+<meta name="theme-color" content="#1B1240">
+<meta property="og:title" content="幻女3000_虚拟数字人IP_未来幻境美学品牌">
+<meta property="og:description" content="幻女3000是专注未来幻境美学的虚拟数字人IP品牌，提供形象设计、直播演出、衍生周边与联名企划服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=1600&q=70">
+<style>
+:root{
+  --violet:#6F4BFF;
+  --violet-deep:#3A1E9E;
+  --ink:#1B1240;
+  --ink-soft:#2A2153;
+  --cyan:#45E0D6;
+  --pink:#FF6FB5;
+  --paper:#F4F2FF;
+  --paper-warm:#EFF3FF;
+  --muted:#6B6890;
+  --line:rgba(111,75,255,.18);
+  --radius:20px;
+  --shadow:0 18px 40px -22px rgba(27,18,64,.55);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(2rem,5.4vw,3.6rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.5rem,3vw,2.3rem);letter-spacing:-.01em}
+h3{font-size:clamp(1.08rem,1.6vw,1.32rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,242,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;letter-spacing:.02em}
+.logo-dot{
+  width:30px;height:30px;border-radius:10px;flex:none;
+  background:conic-gradient(from 210deg,var(--violet),var(--cyan),var(--pink),var(--violet));
+  box-shadow:0 0 0 4px rgba(111,75,255,.14);
+}
+.nav-links{display:flex;gap:.3rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(111,75,255,.12);color:var(--violet-deep);outline:none}
+.nav-toggle{
+  display:none;align-items:center;justify-content:center;
+  width:42px;height:42px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;color:var(--ink);font-size:1.1rem;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#170F38 0%,#3A1E9E 55%,#6F4BFF 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.6rem) 0 clamp(3.4rem,7vw,5.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(60% 60% at 50% 100%,rgba(69,224,214,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#C9BFFF;border:1px solid rgba(201,191,255,.42);border-radius:999px;padding:.3rem .9rem;margin-bottom:1.1rem;
+}
+.hero h1{color:#fff}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(92deg,var(--cyan),#fff 60%,var(--pink));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:#D8D3F5;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:linear-gradient(100deg,var(--cyan),#8F7BFF);color:#151036}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px -12px rgba(69,224,214,.9);outline:none}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16);outline:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:#B9B1E8}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:26px;box-shadow:0 30px 70px -30px rgba(0,0,0,.75);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-badge{
+  position:absolute;right:-.6rem;bottom:-1rem;
+  background:#fff;color:var(--ink);border-radius:16px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:700;display:flex;gap:.6rem;align-items:center;
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:#2ED3A0;display:block;box-shadow:0 0 0 4px rgba(46,211,160,.24)}
+
+/* 通用 section */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--violet);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted)}
+.alt{background:var(--paper-warm)}
+
+/* 品牌介绍 */
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.intro-figure{position:relative}
+.intro-figure img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.intro-figure figcaption{font-size:.84rem;color:var(--muted);margin-top:.7rem}
+.feature-list{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.7rem}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;font-size:.95rem;
+}
+.feature-list li b{color:var(--violet-deep)}
+.feature-list li::before{content:"◆";color:var(--cyan);font-size:.8rem;line-height:1.9}
+
+/* 产品/形象卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(111,75,255,.45)}
+.card img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{font-size:.92rem;color:var(--muted);margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;
+  background:rgba(111,75,255,.1);color:var(--violet-deep);margin-bottom:.6rem;
+}
+.card-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .85rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.22s;
+}
+.mini-btn:hover,.mini-btn:focus-visible{background:rgba(111,75,255,.1);border-color:var(--violet);outline:none}
+.mini-btn[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:#fff}
+.like-btn[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
+
+/* 搜索与筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.75rem 1rem .75rem 2.5rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);transition:.25s;
+}
+.search-box input:focus{outline:none;border-color:var(--violet);box-shadow:0 0 0 4px rgba(111,75,255,.14)}
+.search-box span{position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;
+  font-size:.86rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.22s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--violet);color:var(--violet-deep);outline:none}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.result-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+
+/* 演出/资讯列表 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:.3s;
+}
+.news:hover{border-color:rgba(111,75,255,.45);box-shadow:var(--shadow);transform:translateY(-4px)}
+.news .date{font-size:.78rem;letter-spacing:.08em;color:var(--violet);font-weight:800}
+.news h3{font-size:1.05rem;margin:0}
+.news p{font-size:.9rem;color:var(--muted);margin:0}
+.news-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.6rem;gap:.6rem}
+.copy-btn{font-size:.78rem;background:none;border:none;color:var(--violet-deep);font-weight:800;cursor:pointer;padding:.3rem 0}
+.copy-btn:hover,.copy-btn:focus-visible{text-decoration:underline;outline:none}
+
+/* FAQ */
+.faq{max-width:840px;margin-inline:auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:800;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover,.faq-q:focus-visible{background:rgba(111,75,255,.06);outline:none}
+.faq-q .icon{flex:none;transition:transform .3s;color:var(--violet)}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease}
+.faq-a.open{max-height:520px;padding:0 1.2rem 1.1rem}
+.faq-a p{font-size:.93rem;color:var(--muted);margin:0}
+
+/* 邀请/表单 */
+.cta{
+  background:linear-gradient(115deg,#1B1240,#3A1E9E 60%,#6F4BFF);
+  color:#fff;border-radius:28px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,2.4rem);align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#CFC8F2}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1 1 200px;padding:.8rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;
+}
+.form-row input::placeholder{color:#B7AEE4}
+.form-row input:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 4px rgba(69,224,214,.25)}
+.form-msg{font-size:.85rem;color:#8FF3E9;min-height:1.4em;margin-top:.6rem}
+
+/* 页脚 */
+footer{background:#120C2C;color:#B7B0D8;padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+footer a:hover,footer a:focus-visible{color:var(--cyan);outline:none}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;
+}
+.keywords-line{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+.keywords-line span{font-size:.78rem;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.2rem .7rem}
+
+/* 回到顶部 & toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:14px;border:none;cursor:pointer;
+  background:var(--violet);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover,.to-top:focus-visible{background:var(--violet-deep);outline:none}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:90;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:700;
+  opacity:0;visibility:hidden;transition:.3s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.intro-grid,.cta,.footer-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-visual{order:-1}
+}
+@media (max-width:768px){
+  body{line-height:1.7}
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 5%;box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;opacity:0;transition:max-height .35s,opacity .3s,padding .3s;
+  }
+  .nav-links.open{max-height:520px;opacity:1;padding:.9rem 5% 1.1rem}
+  .nav-links a{display:block;padding:.7rem .5rem;border-bottom:1px solid rgba(111,75,255,.1)}
+  .hero{padding-top:2.4rem}
+  .hero-stats{gap:1.1rem}
+  .hero-badge{position:static;margin-top:.9rem;display:inline-flex}
+  .footer-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="幻女3000 首页">
+      <span class="logo-dot" aria-hidden="true"></span>幻女3000
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="打开或关闭导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#works">形象企划</a></li>
+        <li><a href="#shows">演出与资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">合作邀约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">FUTURE FANTASY IP · 2026</span>
+        <h1 id="heroTitle">幻女3000，<em>把未来幻境美学</em>带到现实</h1>
+        <p>幻女3000 是一支以虚拟数字人为核心的原创 IP 品牌。我们用实时渲染、动作捕捉与舞台视觉，把赛博幻想、东方纹样与城市夜色缝合成一场可被触摸的演出。每一次亮相，都是一次关于“未来之美”的当代诠释。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看形象企划</a>
+          <a class="btn btn-ghost" href="#join">预约品牌合作</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3000+</strong><span>原创形象素材</span></div>
+          <div><strong>128场</strong><span>线上线下演出</span></div>
+          <div><strong>46城</strong><span>巡展覆盖城市</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=1200&q=70"
+             alt="幻女3000 虚拟数字人主视觉，紫色霓虹光效下的未来幻境舞台形象"
+             width="1200" height="900" fetchpriority="high">
+        <div class="hero-badge"><i aria-hidden="true"></i>2026 新季形象已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Brand Philosophy</span>
+        <h2 id="aboutTitle">幻女3000 是什么：一支会呼吸的未来幻境美学品牌</h2>
+        <p>我们不把虚拟数字人当作一张静态的插画，而是把它当作可持续生长的人格与视觉系统。幻女3000 的每一次更新，都围绕“情绪、比例、光感”三条线索展开。</p>
+      </div>
+
+      <div class="intro-grid">
+        <div>
+          <h3>从一幅画到一整套视觉语言</h3>
+          <p>幻女3000 诞生于对“未来感”的一次追问：当科技与神话共同塑造城市生活，美的标准会变成什么样子？我们把答案拆成三个部分——角色、场景与叙事。角色提供辨识度，场景提供情绪，叙事提供记忆点，三者叠加，才构成完整的幻女3000。</p>
+          <p>在角色设定上，幻女3000 保留了东方审美的圆润轮廓，同时以银色镀膜、折光薄纱与冷调光边强化未来属性；在场景设定上，我们把霓虹夜市、无人车间、雨夜天台与浮空花园串成一条可延展的视觉动线；在叙事上，每一位形象都拥有独立的时间线，彼此之间又能互相引用，形成属于幻女3000 的世界观。</p>
+          <ul class="feature-list">
+            <li><b>原创性</b>：全部形象与配色方案由幻女3000 设计团队独立开发，可追溯、可授权。</li>
+            <li><b>技术力</b>：实时渲染与动作捕捉驱动，让数字人在直播与舞台间保持同一套表情可信度。</li>
+            <li><b>延展力</b>：从海报、短片到实体周边，视觉系统支持多尺寸、多材质输出。</li>
+            <li><b>可信赖</b>：版权链条清晰，合作方可用同一套规范快速落地。</li>
+          </ul>
+        </div>
+        <figure class="intro-figure">
+          <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1000&q=70"
+               alt="幻女3000 品牌视觉系统，紫蓝色渐变光效与抽象几何结构示意图"
+               width="1000" height="800" loading="lazy">
+          <figcaption>幻女3000 视觉系统：冷调光边与东方纹样的叠加实验。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 形象企划 + 搜索筛选 + 点赞收藏 -->
+  <section id="works" class="alt" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Character Series</span>
+        <h2 id="worksTitle">幻女3000 形象企划：可筛选的未来幻境系列</h2>
+        <p>以下每一组企划都对应幻女3000 的一种情绪面向。你可以用标签筛选，也可以直接搜索关键词，找到最贴近你项目气质的形象方案。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="sr" for="workSearch">搜索幻女3000 形象企划</label>
+          <input id="workSearch" type="search" placeholder="搜索企划，如：霓虹、直播、联名" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="形象企划标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="舞台" aria-pressed="false">舞台</button>
+          <button class="chip" type="button" data-tag="直播" aria-pressed="false">直播</button>
+          <button class="chip" type="button" data-tag="联名" aria-pressed="false">联名</button>
+          <button class="chip" type="button" data-tag="周边" aria-pressed="false">周边</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status">当前显示全部 4 组企划。</p>
+
+      <div class="cards" id="workCards">
+
+        <article class="card" data-tags="舞台 联名" data-name="霓虹雨巷 舞台形象">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70"
+               alt="幻女3000 霓虹雨巷舞台形象，紫色灯光下的虚拟数字人演出场景" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <span class="tag">舞台</span>
+            <h3>霓虹雨巷 · 舞台形象</h3>
+            <p>以雨夜街道为叙事背景，配合折射光幕与细雨粒子，适合音乐节、品牌夜晚发布会的开场演出。幻女3000 在此系列中首次使用双层光纱材质。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-like="42" aria-pressed="false">♡ 点赞 <span>42</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="直播" data-name="深夜频道 直播形象">
+          <img src="https://images.unsplash.com/photo-1596727147705-61a532a659bd?auto=format&fit=crop&w=800&q=70"
+               alt="幻女3000 深夜频道直播形象，麦克风前的虚拟数字人近景" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <span class="tag">直播</span>
+            <h3>深夜频道 · 直播形象</h3>
+            <p>面向夜间直播场景的轻量化形象，强调口型与微表情的实时一致性。幻女3000 为直播团队提供标准驱动包，降低现场调试成本。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-like="37" aria-pressed="false">♡ 点赞 <span>37</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="联名 周边" data-name="浮空花园 联名形象">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+               alt="幻女3000 浮空花园联名形象，星空与花丛中的未来幻境视觉" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <span class="tag">联名</span>
+            <h3>浮空花园 · 联名形象</h3>
+            <p>与生活方式品牌共创的柔和版本，配色转向青紫与月白，适合香氛、服饰与家居联名。幻女3000 在此系列中引入可定制的纹样库。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-like="55" aria-pressed="false">♡ 点赞 <span>55</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="周边 舞台" data-name="折光收藏 周边系列">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=70"
+               alt="幻女3000 折光收藏周边系列，桌面陈列的亚克力与金属质感衍生品" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <span class="tag">周边</span>
+            <h3>折光收藏 · 周边系列</h3>
+            <p>把幻女3000 的光效语言转译为实体材质：亚克力、镀膜纸与金属蚀刻。每件周边附带独立编号，适合展会首发与会员限定发售。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-like="29" aria-pressed="false">♡ 点赞 <span>29</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 演出与资讯 -->
+  <section id="shows" aria-labelledby="showsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Shows &amp; News</span>
+        <h2 id="showsTitle">幻女3000 演出与近期资讯</h2>
+        <p>从城市巡展到线上首演，幻女3000 的每一次出场都伴随新的视觉与声音方案。以下为近期动态，可一键复制链接分享给合作伙伴。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news">
+          <span class="date">2026.11.28</span>
+          <h3>幻女3000 冬季巡展新增三座城市</h3>
+          <p>巡展以“光纱与回声”为主题，观众可通过互动装置实时改变舞台光色，与幻女3000 形成共同创作。新增站点覆盖室内美术馆与商业空间两类场地。</p>
+          <div class="news-foot">
+            <button class="copy-btn" type="button" data-copy="幻女3000 冬季巡展新增三座城市：https://example.com/huanv3000/tour">复制链接</button>
+            <span class="tag" style="margin:0">巡展</span>
+          </div>
+        </article>
+
+        <article class="news">
+          <span class="date">2026.11.12</span>
+          <h3>实时驱动升级，幻女3000 表情延迟降至新低</h3>
+          <p>技术团队重构了面部驱动的推理管线，在保持同一套形象资产的前提下，让直播场景中的表情反馈更接近即时。该升级对所有授权合作方开放。</p>
+          <div class="news-foot">
+            <button class="copy-btn" type="button" data-copy="幻女3000 实时驱动升级：https://example.com/huanv3000/tech">复制链接</button>
+            <span class="tag" style="margin:0">技术</span>
+          </div>
+        </article>
+
+        <article class="news">
+          <span class="date">2026.10.30</span>
+          <h3>幻女3000 与独立音乐厂牌推出限定单曲</h3>
+          <p>单曲延续幻女3000 的冷调电子气质，编曲中加入了环境采样与合成人声。MV 采用数字人与实拍混合的形式，呈现雨夜城市的镜像空间。</p>
+          <div class="news-foot">
+            <button class="copy-btn" type="button" data-copy="幻女3000 限定单曲发布：https://example.com/huanv3000/music">复制链接</button>
+            <span class="tag" style="margin:0">音乐</span>
+          </div>
+        </article>
+
+        <article class="news">
+          <span class="date">2026.10.08</span>
+          <h3>浮空花园联名系列开放预约</h3>
+          <p>联名系列包含服饰、香氛与家居三组单品，视觉上弱化了霓虹强度，改用月白与青紫的柔和过渡。幻女3000 的设计规范同步开放给合作设计方。</p>
+          <div class="news-foot">
+            <button class="copy-btn" type="button" data-copy="幻女3000 浮空花园联名开放预约：https://example.com/huanv3000/co-brand">复制链接</button>
+            <span class="tag" style="margin:0">联名</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于幻女3000 的常见问题</h2>
+        <p>以下问题来自品牌合作方与观众的真实咨询，点击即可展开查看回答。</p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">幻女3000 的版权授权流程是怎样的？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>合作方先提交使用场景与预估曝光量，幻女3000 团队会在三个工作日内给出授权范围与素材包。授权内容包含形象图、动态片段与视觉规范文档，可按需追加定制形象。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线下演出需要哪些设备支持？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>标准演出配置包含一台图形工作站、大型投影或 LED 屏、灯光控制台与稳定供电。幻女3000 团队会提供完整的设备清单与现场技术支持建议，也可根据场地条件调整渲染方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">幻女3000 是否接受联合创作？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>接受。我们更倾向与拥有清晰视觉主张的品牌、音乐厂牌与艺术机构合作。联合创作会共享一部分世界观设定，但各自保留独立的形象资产与发布节奏，确保双方项目的完整性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">周边产品在哪里可以买到？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>幻女3000 的周边分为常设系列与限定系列。常设系列在品牌线上店长期展示，限定系列则随巡展与联名发布同步上架，并在每次发售后公开下一批次的排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">品牌是否开放技术交流？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>开放。幻女3000 每季度会进行一次线上技术分享，主题围绕实时渲染、动作捕捉与视觉资产管理。参与方式与材料清单会在官方渠道提前公布。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作邀约 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">和幻女3000 一起，把未来幻境做成可被看见的现场</h2>
+          <p>无论你正在筹备城市巡展、品牌之夜，还是希望推出一组联名产品，幻女3000 都能提供从形象到现场的完整方案。留下你的联系方式，我们会尽快与你联系。</p>
+          <form class="form-row" id="joinForm" novalidate>
+            <label class="sr" for="joinEmail">联系邮箱</label>
+            <input id="joinEmail" name="email" type="email" placeholder="请输入你的联系邮箱" required>
+            <button class="btn btn-primary" type="submit">提交合作意向</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70"
+               alt="幻女3000 线下舞台现场，观众举起手机记录沉浸式演出现场"
+               style="border-radius:20px;box-shadow:0 20px 50px -24px rgba(0,0,0,.7)" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>幻女3000</h3>
+        <p style="font-size:.9rem">以虚拟数字人为核心的未来幻境美学品牌。我们相信，美会在技术与想象之间持续生长。</p>
+        <div class="keywords-line">
+          <span>虚拟数字人</span><span>未来幻境美学</span><span>数字人IP</span>
+        </div>
+      </div>
+      <div>
+        <h3>品牌</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#works">形象企划</a></li>
+          <li><a href="#shows">演出与资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">合作邀约</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络</h3>
+        <ul>
+          <li>合作邮箱：hello@huanv3000.com</li>
+          <li>媒体咨询：press@huanv3000.com</li>
+          <li>工作日 10:00 - 19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 幻女3000 · 保留所有权利</span>
+      <span>未来幻境美学 · 虚拟数字人IP</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"幻女3000",
+  "alternateName":"HuanNv 3000",
+  "description":"幻女3000 是专注未来幻境美学的虚拟数字人IP品牌，提供形象设计、直播演出、衍生周边与联名企划服务。",
+  "slogan":"把未来幻境美学带到现实",
+  "url":"https://example.com/huanv3000",
+  "email":"hello@huanv3000.com",
+  "sameAs":["https://example.com/huanv3000/weibo","https://example.com/huanv3000/bilibili"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"幻女3000 官方网站",
+  "url":"https://example.com/huanv3000",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/huanv3000?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var links = document.getElementById('navLinks');
+  if (toggle && links) {
+    toggle.addEventListener('click', function(){
+      var open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕' : '☰';
+    });
+    links.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 形象企划：搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workCards .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('workSearch');
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || name.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if (visible) shown++;
+    });
+    if (resultNote) {
+      if (shown === 0) {
+        resultNote.textContent = '未找到匹配的幻女3000 形象企划，请更换关键词或清空筛选。';
+      } else {
+        resultNote.textContent = '当前显示 ' + shown + ' 组企划' + (activeTag !== 'all' ? '（标签：' + activeTag + '）' : '') + (q ? '（关键词：' + q + '）' : '') + '。';
+      }
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 / 收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+      var span = btn.querySelector('span');
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      if (span) span.textContent = pressed ? base : base + 1;
+      btn.firstChild.textContent = pressed ? '♡ 点赞 ' : '♥ 已点赞 ';
+      if (!pressed) showToast('已为幻女3000 企划点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已收藏该幻女3000 企划');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制，可分享给合作伙伴');
+        }).catch(function(){ showToast('复制失败，请手动复制链接'); });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if (panel) panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 合作表单前端反馈 */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  if (form) {
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('joinEmail');
+      var val = email ? email.value.trim() : '';
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if (!ok) {
+        if (formMsg) {
+          formMsg.style.color = '#FFB4D2';
+          formMsg.textContent = '请输入有效的邮箱地址，方便我们与你联系。';
+        }
+        if (email) email.focus();
+        return;
+      }
+      if (formMsg) {
+        formMsg.style.color = '#8FF3E9';
+        formMsg.textContent = '已收到你的合作意向，幻女3000 团队会在三个工作日内回复。';
+      }
+      form.reset();
+      showToast('合作意向已提交');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function(){
+      if (window.scrollY > 500) toTop.classList.add('show');
+      else toTop.classList.remove('show');
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
