@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美mv传谋_天美MV传媒视觉作品_天美MV传谋内容解析</title>
+<meta name="description" content="天美mv传谋官方品牌页，呈现天美MV传媒的视觉作品、制作理念、团队幕后与观众反馈，深度解析天美mv传谋的内容魅力与影像表达。">
+<meta name="keywords" content="天美mv传谋,天美MV传媒,天美mv作品,天美传媒视觉,天美MV制作">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.tianmeimv-chuanmou.com/">
+<meta property="og:title" content="天美mv传谋_天美MV传媒视觉作品_天美MV传谋内容解析">
+<meta property="og:description" content="天美mv传谋官方品牌页，呈现天美MV传媒的视觉作品、制作理念、团队幕后与观众反馈。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3ff0;
+  --brand-deep:#2e1b9b;
+  --accent:#ff8a3d;
+  --accent-soft:#ffe6d5;
+  --ink:#17152b;
+  --ink-soft:#4a4767;
+  --line:#e3e0f2;
+  --surface:#ffffff;
+  --surface-2:#f5f3fd;
+  --radius:16px;
+  --shadow:0 12px 32px rgba(46,27,155,.12);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#f8f7ff 0%,#ffffff 32%,#ffffff 100%);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(12px);
+  background:rgba(255,255,255,.88);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.6vw,1.35rem);
+  letter-spacing:.5px;
+  background:linear-gradient(100deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{font-weight:600;opacity:.85}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  display:block;padding:.42rem .72rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);transition:.25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--surface-2);color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--surface-2);border:1px solid var(--line);
+  width:42px;height:42px;border-radius:12px;margin-left:auto;
+  align-items:center;justify-content:center;color:var(--brand-deep);
+}
+.burger svg{width:20px;height:20px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2rem,4vw,3.4rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(60% 70% at 12% 8%,rgba(91,63,240,.14),transparent 60%),
+    radial-gradient(50% 60% at 88% 20%,rgba(255,138,61,.16),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.2rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#a8490a;
+  font-size:.8rem;font-weight:700;letter-spacing:.4px;
+  padding:.3rem .82rem;border-radius:999px;border:1px solid #ffd3b3;
+}
+h1{
+  font-size:clamp(1.85rem,4.2vw,3.05rem);
+  line-height:1.22;margin:.85rem 0 .9rem;
+  letter-spacing:-.5px;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(96deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:var(--ink-soft);margin:0 0 1.2rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.25s;background:var(--brand);color:#fff;
+  box-shadow:0 8px 20px rgba(91,63,240,.28);
+}
+.btn:hover{transform:translateY(-2px);background:var(--brand-deep);box-shadow:0 12px 26px rgba(91,63,240,.32)}
+.btn.ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{background:var(--surface-2);border-color:#cdc6f5}
+.hero-art{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid #ece9fb;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;transition:transform .7s ease}
+.hero-art:hover img{transform:scale(1.05)}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;right:14px;
+  background:rgba(255,255,255,.92);border-radius:14px;
+  padding:.6rem .85rem;font-size:.82rem;color:var(--ink-soft);
+  border:1px solid rgba(91,63,240,.18);backdrop-filter:blur(6px);
+}
+.hero-badge strong{color:var(--brand-deep)}
+
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;
+  margin-top:clamp(1.6rem,3.4vw,2.6rem);position:relative;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.95rem 1rem;text-align:center;transition:.25s;
+}
+.stat:hover{border-color:var(--brand);transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--brand-deep);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:1.6rem}
+.sec-tag{
+  font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;
+  color:var(--brand);margin-bottom:.4rem;display:block;
+}
+h2{
+  font-size:clamp(1.4rem,2.7vw,2.05rem);line-height:1.3;margin:.2rem 0 .6rem;letter-spacing:-.3px;
+}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem .9rem;flex:1 1 240px;max-width:340px;
+}
+.search-box input{border:0;outline:0;background:transparent;flex:1;font-size:.92rem;color:var(--ink);min-width:0}
+.search-box svg{width:17px;height:17px;color:var(--ink-soft);flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:var(--surface-2);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.4rem .92rem;border-radius:999px;font-size:.85rem;transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty{
+  display:none;text-align:center;color:var(--ink-soft);padding:2.2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfaff;
+}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d5cdf8}
+.card .thumb{position:relative;overflow:hidden;background:var(--surface-2)}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .6s}
+.card:hover .thumb img{transform:scale(1.07)}
+.tagline{
+  position:absolute;top:10px;left:10px;background:rgba(23,21,43,.72);color:#fff;
+  font-size:.72rem;padding:.2rem .58rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.65rem}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:var(--surface-2);border-radius:999px;padding:.22rem .66rem;
+  font-size:.78rem;color:var(--ink-soft);transition:.22s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.on{background:#ffe9e6;border-color:#ffb4a8;color:#c23a26;font-weight:700}
+.fav-btn.on{background:#fff3e0;border-color:#ffc98a;color:#b4650b;font-weight:700}
+.card-meta .spacer{margin-left:auto}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,3rem);align-items:center}
+.about-text p{color:var(--ink-soft);margin:0 0 1rem}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;margin-top:1.2rem}
+.kv div{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem}
+.kv b{display:block;color:var(--brand-deep);font-size:.95rem}
+.kv span{font-size:.82rem;color:var(--ink-soft)}
+.about-art{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #ece9fb}
+.about-art img{aspect-ratio:5/4;object-fit:cover}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 1.4rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:5px;top:.42rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);transition:.25s;
+}
+.timeline li:hover::before{background:var(--accent);border-color:var(--accent);transform:scale(1.15)}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.5px}
+.timeline h3{margin:.1rem 0 .25rem;font-size:1.02rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* voices / quotes */
+.voices{background:var(--surface-2);border-radius:26px;padding:clamp(1.6rem,3.4vw,2.8rem)}
+.quote-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.quote{
+  background:#fff;border-radius:var(--radius);padding:1.1rem 1.15rem;border:1px solid var(--line);
+  transition:.28s;position:relative;
+}
+.quote:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.quote p{margin:0 0 .8rem;font-size:.94rem}
+.quote-by{display:flex;align-items:center;gap:.6rem}
+.quote-by img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.quote-by b{display:block;font-size:.88rem}
+.quote-by span{font-size:.76rem;color:var(--ink-soft)}
+.stars{color:var(--accent);font-size:.8rem;letter-spacing:1px}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1.05rem;
+  transition:.25s;
+}
+details:hover{border-color:#cfc7f7}
+details[open]{border-color:var(--brand);box-shadow:0 8px 22px rgba(91,63,240,.1)}
+summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:1.25rem;font-weight:400;color:var(--brand);
+  transition:transform .25s;flex:none;
+}
+details[open] summary::after{content:"–";transform:rotate(0deg)}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#8a5cff);
+  color:#fff;border-radius:26px;padding:clamp(1.7rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,138,61,.55),transparent 68%);
+  right:-90px;bottom:-140px;pointer-events:none;
+}
+.cta h2{margin-top:0}
+.cta p{color:rgba(255,255,255,.86);margin:0 0 1.1rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;position:relative;z-index:1}
+.cta .btn{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta .btn:hover{background:#ffe9dc;color:#a8490a}
+.cta .btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.cta .btn.line:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* footer */
+footer{background:#17152b;color:#c9c5e6;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:clamp(2rem,4vw,3rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer p{font-size:.88rem;margin:0 0 .7rem;color:#a9a4c9}
+footer li{list-style:none;margin-bottom:.45rem;font-size:.88rem}
+footer ul{padding:0;margin:0}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#8f8ab3;
+}
+
+/* floating */
+.to-top,#toast{
+  position:fixed;z-index:70;
+}
+#to-top-btn{
+  right:16px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:none;align-items:center;justify-content:center;
+  box-shadow:0 10px 24px rgba(46,27,155,.35);transition:.25s;
+}
+#to-top-btn.show{display:flex}
+#to-top-btn:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toast{
+  left:50%;bottom:26px;transform:translate(-50%,26px);opacity:0;
+  background:#17152b;color:#fff;padding:.6rem 1.05rem;border-radius:999px;
+  font-size:.86rem;pointer-events:none;transition:.32s;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:1.2rem;
+  background:rgba(23,21,43,.55);backdrop-filter:blur(3px);
+}
+.modal.open{display:flex}
+.modal-panel{
+  background:#fff;border-radius:20px;padding:1.4rem 1.4rem 1.15rem;max-width:480px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-panel h3{margin:0 0 .4rem;font-size:1.12rem}
+.modal-panel p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .9rem}
+.modal-panel input,.modal-panel textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.62rem .8rem;
+  font:inherit;font-size:.9rem;margin-bottom:.7rem;background:#fbfaff;color:var(--ink);
+}
+.modal-panel textarea{min-height:88px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.3rem}
+
+/* media */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{order:-1}
+  .about-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1.1rem 1rem;
+    max-height:0;overflow:hidden;opacity:0;pointer-events:none;
+    transition:max-height .35s ease,opacity .25s ease,padding .3s;
+  }
+  .nav.open{max-height:420px;opacity:1;pointer-events:auto}
+  .nav a{padding:.7rem .6rem;border-radius:10px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.quote-grid{grid-template-columns:1fr}
+  .kv{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box{max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">天美mv传谋<span>社</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="main-nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="主导航">
+      <a href="#works" class="active">精选作品</a>
+      <a href="#about">品牌理念</a>
+      <a href="#process">制作流程</a>
+      <a href="#voices">观众回声</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">合作投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">天美MV传媒 · 视觉叙事工厂</span>
+          <h1 id="hero-title">天美mv传谋：把一首歌，<em>拍成一个世界</em></h1>
+          <p>天美mv传谋以影像重述旋律。我们专注音乐短片的策划、拍摄与后期整合，用镜头语言把歌词里的情绪、夜色里的故事、舞台外的真实，一帧一帧地交还给观众。这里没有速成的模板，只有被反复打磨的光影与节奏。</p>
+          <div class="hero-actions">
+            <a class="btn" href="#works">浏览精选作品
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </a>
+            <button class="btn ghost" id="copy-link" type="button">复制本站链接</button>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=70" alt="天美mv传谋摄影团队在舞台灯光下进行音乐短片拍摄的现场画面" width="1000" height="750" loading="eager">
+          <div class="hero-badge"><strong>2026 秋季企划</strong> · 天美MV传媒十二支新作同步筹备中，主打都市夜色与情绪特写</div>
+        </div>
+      </div>
+      <div class="stats" aria-label="天美mv传谋平台数据">
+        <div class="stat"><b>12</b><span>年度企划作品</span></div>
+        <div class="stat"><b>860+</b><span>累计拍摄场次</span></div>
+        <div class="stat"><b>2400万</b><span>作品全网播放</span></div>
+        <div class="stat"><b>96%</b><span>合作方复签率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Selected Works</span>
+        <h2 id="works-title">天美mv传谋精选作品档案</h2>
+        <p>从都市夜行到海岸日出，从演奏厅到天台角落，天美MV传媒的每一支短片都围绕"听得见的画面"展开。你可以按题材筛选，也可以直接搜索标题或主题词。</p>
+      </div>
+
+      <div class="tools">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+          <input type="search" id="work-search" placeholder="搜索作品名称或主题，如：夜色" aria-label="搜索天美mv传谋作品">
+        </label>
+        <div class="chips" role="group" aria-label="作品标签筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="夜色" type="button">都市夜色</button>
+          <button class="chip" data-filter="青春" type="button">青春叙事</button>
+          <button class="chip" data-filter="海岸" type="button">海岸光影</button>
+          <button class="chip" data-filter="舞台" type="button">舞台演绎</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="work-grid">
+
+        <article class="card" data-tags="夜色 都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="天美mv传谋作品《霓虹之外》中都市夜色与霓虹灯牌的画面" width="700" height="438" loading="lazy">
+            <span class="tagline">都市夜色</span>
+          </div>
+          <div class="card-body">
+            <h3>《霓虹之外》</h3>
+            <p>天美mv传谋用长焦压缩街道纵深，让雨夜的车灯成为节奏鼓点。三分钟里，主角从地铁口走入霓虹，再走出霓虹，完成一次和自我的心照。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-base="328">♥ <span>328</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer">2026.09</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="青春 叙事">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="天美mv传谋作品《七月的课间》呈现校园走廊与青春人物的画面" width="700" height="438" loading="lazy">
+            <span class="tagline">青春叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>《七月的课间》</h3>
+            <p>以固定机位记录一段走廊的十分钟。天美mv传谋让演员在真实校园里自然走动，后期只保留风声与钢琴，把少年时的心动还给了细节。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-base="271">♥ <span>271</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer">2026.07</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="海岸 光影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="天美mv传谋作品《潮汐清单》中日出时分海岸线与浪花的画面" width="700" height="438" loading="lazy">
+            <span class="tagline">海岸光影</span>
+          </div>
+          <div class="card-body">
+            <h3>《潮汐清单》</h3>
+            <p>凌晨四点半的海岸，天美mv传谋等到了那一段黄金色反光。全片没有一句台词，只有水声、吉他和一个把清单折成纸船的人。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-base="412">♥ <span>412</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer">2026.05</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="舞台 演绎">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="天美mv传谋作品《一处高音》中歌手在舞台追光下演唱的现场画面" width="700" height="438" loading="lazy">
+            <span class="tagline">舞台演绎</span>
+          </div>
+          <div class="card-body">
+            <h3>《一处高音》</h3>
+            <p>拍摄对象是一位独立歌手。天美mv传谋用六台机位捕捉她唱到高音时肩颈的颤动，把录音棚里的完美，换成现场的热度与呼吸。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-base="356">♥ <span>356</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer">2026.03</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="夜色 都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=700&q=70" alt="天美mv传谋作品《末班电梯》中夜间电梯间与冷色调灯光的画面" width="700" height="438" loading="lazy">
+            <span class="tagline">都市夜色</span>
+          </div>
+          <div class="card-body">
+            <h3>《末班电梯》</h3>
+            <p>整支短片发生在一平方米的电梯空间。天美mv传谋用反光不锈钢墙面做"无限循环"，让主角的犹豫在镜中不断重复，直到门再次打开。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-base="198">♥ <span>198</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer">2025.12</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="青春 海岸">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="天美mv传谋作品《写给夏天的信》中笔记本与窗外光线的画面" width="700" height="438" loading="lazy">
+            <span class="tagline">青春叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>《写给夏天的信》</h3>
+            <p>一封没有寄出的信，被拆成六个章节。天美mv传谋把书桌、球场、便利店和末班公交剪成一条时间线，让"夏天"变成一个可以触摸的词。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-base="303">♥ <span>303</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer">2025.08</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="empty-tip">没有找到匹配的作品，试试"夜色""海岸"或清空关键词再搜索。</div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="sec-tag">Brand Story</span>
+          <h2 id="about-title">天美mv传谋在坚持什么</h2>
+          <p>天美mv传谋不是一个只负责"拍得好看"的团队。音乐短片最难的部分，从来不是器材，而是如何让画面服从旋律、让演员服从情绪、让剪辑服从呼吸。天美MV传媒把这三个"服从"写在每一份策划案的第一页。</p>
+          <p>我们相信，一支好的音乐影像应该有明确的"关键时刻"：可能是鼓点落下时主角抬头的那一瞬，可能是间奏中空镜里突然出现的路人，也可能只是乐手按下琴键前的一次深呼吸。天美mv传谋把预算和时间优先分配到这些瞬间，而不是平均地洒满整支片子。</p>
+          <p>从脚本分镜到现场调度，从色彩基调到声音设计，天美mv传谋坚持全流程自持。我们不外包调色，不外包混音，因为"传谋"二字本身就意味着信息的完整传递——任何一个环节的转手，都会让最初的那点意思走样。</p>
+          <div class="kv">
+            <div><b>音乐优先</b><span>先读谱，再取景，镜头长度跟着节拍走</span></div>
+            <div><b>现场真实</b><span>多用实景与自然光，保留环境音细节</span></div>
+            <div><b>克制表达</b><span>不用堆砌特效，让情绪自己完成叙事</span></div>
+            <div><b>可复盘</b><span>每支作品交付后输出完整制作复盘文档</span></div>
+          </div>
+        </div>
+        <div class="about-art">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="天美mv传谋后期团队在剪辑台前讨论音乐短片色彩与节奏的画面" width="900" height="720" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Production Flow</span>
+        <h2 id="process-title">天美mv传谋的制作流程与时间线</h2>
+        <p>一支五分钟的音乐短片，通常要走完以下四个阶段。天美MV传媒把每一步都拆成可验收的节点，让合作方清楚知道钱花在哪里、时间花在哪里。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>第 1–5 天 · 概念与脚本</time>
+          <h3>听懂歌，再谈画面</h3>
+          <p>天美mv传谋的策划会先与音乐人确认歌曲的关键情绪点，找出必须"给到镜头"的歌词位置，再由此反向推导场景数量与演员调度，避免脚本与旋律各说各话。</p>
+        </li>
+        <li>
+          <time>第 6–12 天 · 分镜与勘景</time>
+          <h3>把想象落在具体的光线上</h3>
+          <p>分镜师会标注每个镜头的焦段与运动方式，美术组则带着时辰表去实地勘景。天美MV传媒习惯在勘景阶段就锁定日落方向，因为自然光不可复制，一旦错过就要多等一天。</p>
+        </li>
+        <li>
+          <time>第 13–18 天 · 现场拍摄</time>
+          <h3>为情绪保留重来的余地</h3>
+          <p>天美mv传谋现场坚持"关键镜头至少两条"，一条执行原方案，一条留给临场灵感。舞台段落采用多机位同步，确保后期在剪辑台上仍有取舍空间。</p>
+        </li>
+        <li>
+          <time>第 19–26 天 · 剪辑、调色与混音</time>
+          <h3>让声音和画面互相成全</h3>
+          <p>粗剪阶段以音乐为基准对齐节拍，精剪阶段再做画面内的动作衔接。天美mv传谋的调色以"皮肤不能脏、夜色不能糊、高光不能爆"为底线，最后用环境音铺满空间，让观众觉得自己就在现场。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="voices">
+        <div class="sec-head">
+          <span class="sec-tag">Audience Voices</span>
+          <h2 id="voices-title">看过天美mv传谋之后，他们这样说</h2>
+          <p>观众反馈是天美MV传媒最重视的复盘依据。以下评论来自作品发布后的公开留言精选。</p>
+        </div>
+        <div class="quote-grid">
+          <article class="quote">
+            <p>“《潮汐清单》看到第三遍才注意到，主角其实一直在等浪退。天美mv传谋的镜头不急着解释，这很难得。”</p>
+            <div class="quote-by">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="天美mv传谋观众用户林知的头像照片" width="38" height="38" loading="lazy">
+              <div><b>林知</b><span class="stars">★★★★★</span></div>
+            </div>
+          </article>
+          <article class="quote">
+            <p>“都市夜色那几支片子的雨声特别真，戴耳机看的时候，感觉自己站在天桥下面躲雨。” </p>
+            <div class="quote-by">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="天美mv传谋观众用户陈野的头像照片" width="38" height="38" loading="lazy">
+              <div><b>陈野</b><span class="stars">★★★★★</span></div>
+            </div>
+          </article>
+          <article class="quote">
+            <p>“作为独立音乐人，我把《一处高音》的现场版发给了团队。天美mv传谋没有修掉喘气声，反而让它成立，这就是尊重音乐。”</p>
+            <div class="quote-by">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=120&q=70" alt="天美mv传谋合作音乐人周屿的头像照片" width="38" height="38" loading="lazy">
+              <div><b>周屿</b><span class="stars">★★★★★</span></div>
+            </div>
+          </article>
+          <article class="quote">
+            <p>“《七月的课间》让我想起自己坐过的那条走廊。天美mv传谋拍青春不靠滤镜，靠的是敢让画面安静下来。”</p>
+            <div class="quote-by">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="天美mv传谋观众用户苏禾的头像照片" width="38" height="38" loading="lazy">
+              <div><b>苏禾</b><span class="stars">★★★★☆</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">关于天美mv传谋的常见问答</h2>
+        <p>以下问题来自合作沟通与公开留言，做了整理与合并。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>天美mv传谋主要承接哪类音乐影像项目？</summary>
+          <p>天美mv传谋的主体业务是原创歌曲的音乐短片、现场演出记录和多章节视觉企划。都市夜色、青春叙事、海岸光影、舞台演绎是我们相对成熟的四条内容线，也接受融合型的定制方案。</p>
+        </details>
+        <details>
+          <summary>一支完整的作品，天美mv传谋需要多长时间交付？</summary>
+          <p>标准流程约 26 天：概念与脚本 5 天、分镜与勘景 7 天、现场拍摄 6 天、剪辑调色混音 8 天。若涉及跨城取景或特殊天气条件，天美MV传媒会在排期表中预留弹性窗口，避免因等待光线而压缩后期质量。</p>
+        </details>
+        <details>
+          <summary>为什么天美mv传谋坚持不外包调色和混音？</summary>
+          <p>因为色彩与声音决定了观众是否"相信"这支片子。天美mv传谋把调色视为叙事的一部分，把混音视为空间的延伸，这两项一旦转手，最初在拍摄现场确定的气质很容易在交接中被稀释。</p>
+        </details>
+        <details>
+          <summary>天美MV传媒的作品可以在哪些平台观看？</summary>
+          <p>天美mv传谋的作品以本站档案页为索引，同时分发到主流视频与音乐平台。站内档案页会标注每支片的题材标签、发布时间与主创信息，便于检索与回顾。</p>
+        </details>
+        <details>
+          <summary>个人音乐人可以参与天美mv传谋的企划吗？</summary>
+          <p>可以。天美mv传谋常年保留若干开放名额，用于支持独立音乐人的首个短片项目。提交时只需附上作品音频、希望表达的核心情绪，以及可配合的时间段。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">把你的歌，交给天美mv传谋</h2>
+          <p>无论是已经录好的成品，还是只写了一半的旋律，都可以先来聊一聊。天美MV传媒会在三个工作日内给出方向性建议——不收费，也不绕弯子。</p>
+          <div class="cta-actions">
+            <button class="btn" id="open-submit" type="button">提交合作意向</button>
+            <button class="btn line" id="share-btn" type="button">分享给朋友</button>
+          </div>
+        </div>
+        <div>
+          <p style="margin:0;color:rgba(255,255,255,.9);font-size:.92rem">企划窗口每年开放两次，分别在春季与秋季。2026 秋季档的拍摄排期已过半数，新的合作将优先进入 2027 年春季的沟通名单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>天美mv传谋</h3>
+        <p>天美mv传谋专注音乐影像的策划与制作，以旋律为骨架，以光影为血肉，把每一首歌重新讲述一次。天美MV传媒的档案持续更新，欢迎常回来看看。</p>
+      </div>
+      <div>
+        <h3>内容分区</h3>
+        <ul>
+          <li><a href="#works">精选作品档案</a></li>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#voices">观众回声</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">合作与投稿</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系窗口</h3>
+        <ul>
+          <li>企划咨询：plan@tianmeimv.cn</li>
+          <li>媒体合作：media@tianmeimv.cn</li>
+          <li>工作日 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天美mv传谋 · 天美MV传谋品牌官方网站</span>
+      <span>音乐影像 · 视觉叙事 · 全流程制作</span>
+    </div>
+  </div>
+</footer>
+
+<button id="to-top-btn" type="button" aria-label="回到页面顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg>
+</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal-submit" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-panel">
+    <h3 id="modal-title">提交合作意向</h3>
+    <p>留下你的作品名称与联系方式，天美mv传谋企划组会在三个工作日内回复。</p>
+    <input type="text" id="f-name" placeholder="作品名称或项目名">
+    <input type="email" id="f-mail" placeholder="联系邮箱">
+    <textarea id="f-msg" placeholder="简单描述你想表达的核心情绪"></textarea>
+    <div class="modal-actions">
+      <button class="btn ghost" id="submit-cancel" type="button">取消</button>
+      <button class="btn" id="submit-ok" type="button">发送</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.tianmeimv-chuanmou.com/#org",
+      "name":"天美mv传谋",
+      "alternateName":"天美MV传媒",
+      "description":"天美mv传谋专注音乐影像的策划与制作，提供音乐短片、现场演出记录与视觉企划服务。",
+      "url":"https://www.tianmeimv-chuanmou.com/",
+      "email":"plan@tianmeimv.cn"
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.tianmeimv-chuanmou.com/#site",
+      "url":"https://www.tianmeimv-chuanmou.com/",
+      "name":"天美mv传谋官方网站",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.tianmeimv-chuanmou.com/#org"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"天美mv传谋主要承接哪类音乐影像项目？","acceptedAnswer":{"@type":"Answer","text":"主体业务是原创歌曲的音乐短片、现场演出记录和多章节视觉企划，覆盖都市夜色、青春叙事、海岸光影与舞台演绎四条内容线。"}},
+        {"@type":"Question","name":"一支完整的作品，天美mv传谋需要多长时间交付？","acceptedAnswer":{"@type":"Answer","text":"标准流程约26天：概念与脚本5天、分镜与勘景7天、现场拍摄6天、剪辑调色混音8天，跨城取景会预留弹性窗口。"}},
+        {"@type":"Question","name":"为什么天美mv传谋坚持不外包调色和混音？","acceptedAnswer":{"@type":"Answer","text":"色彩与声音决定了观众是否相信这支片子，天美mv传谋把调色视为叙事的一部分，把混音视为空间的延伸。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('main-nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function markActive(){
+    var pos = window.scrollY + window.innerHeight * 0.35;
+    var idx = 0;
+    sections.forEach(function(s,i){ if(s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', markActive, {passive:true});
+  markActive();
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('work-grid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('empty-tip');
+  var searchInput = document.getElementById('work-search');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var on = btn.classList.toggle('on');
+      var n = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      if(on){ n += 1; } else { n -= 0; }
+      span.textContent = on ? (n + 1) : n;
+      toast(on ? '已为这支天美mv传谋作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏至我的天美mv传谋片单' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copy-link').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，快去分享天美mv传谋吧'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制，快去分享天美mv传谋吧'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('share-btn').addEventListener('click', function(){
+    var data = { title:'天美mv传谋', text:'天美mv传谋：把一首歌拍成一个世界', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('感谢分享天美mv传谋'); }).catch(function(){});
+    } else {
+      toast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modal = document.getElementById('modal-submit');
+  function openModal(){ modal.classList.add('open'); document.getElementById('f-name').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('open-submit').addEventListener('click', openModal);
+  document.getElementById('submit-cancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submit-ok').addEventListener('click', function(){
+    var name = document.getElementById('f-name').value.trim();
+    var mail = document.getElementById('f-mail').value.trim();
+    if(!name || !mail){ toast('请先填写作品名称与联系邮箱'); return; }
+    closeModal();
+    toast('已收到，天美mv传谋企划组会在三个工作日内回复');
+    document.getElementById('f-name').value = '';
+    document.getElementById('f-mail').value = '';
+    document.getElementById('f-msg').value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById('to-top-btn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
