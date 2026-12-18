@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆传媒视频_影视短剧制作发布平台_豆传媒视频官网</title>
+<meta name="description" content="豆传媒视频是专注短剧与原创影像的制作发布平台，提供项目介绍、代表作品、制作流程与团队合作信息。">
+<meta name="keywords" content="豆传媒视频,短剧制作,原创影像,视频发布平台,影视内容">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="豆传媒视频_影视短剧制作发布平台">
+<meta property="og:description" content="豆传媒视频以短剧和原创影像为核心，连接创作、制作与发布。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#e84a5f;
+  --brand-dark:#b83247;
+  --brand-soft:#fff1f3;
+  --accent:#2f6f8f;
+  --ink:#1f2430;
+  --muted:#5d6475;
+  --line:#e6e8ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,36,48,.08);
+  --shadow-hover:0 18px 40px rgba(31,36,48,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(92%,var(--maxw));margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+.skip-link:focus{left:8px}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--ink);white-space:nowrap;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#ff9a6b);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(232,74,95,.35);
+}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);padding:.5rem .75rem;border-radius:10px;font-size:.9rem;font-weight:600;
+}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 85% 20%,rgba(232,74,95,.16),transparent 45%),
+    radial-gradient(circle at 10% 90%,rgba(47,111,143,.14),transparent 40%),
+    linear-gradient(160deg,#ffffff 0%,#f4f6fd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:3.5rem 0 3.8rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;
+  border:1px solid rgba(232,74,95,.25);
+}
+h1{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+h1 .hl{color:var(--brand)}
+.hero p.lead{font-size:1.03rem;color:var(--muted);max-width:34rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(232,74,95,.3)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--brand-dark);box-shadow:0 14px 28px rgba(232,74,95,.36)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem}
+.stat strong{display:block;font-size:1.55rem;color:var(--ink);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.floating-card{
+  position:absolute;right:-8px;bottom:-22px;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:600;
+}
+.floating-card .dot{width:10px;height:10px;border-radius:50%;background:#2fbf7a}
+/* Section base */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,2.7vw,2rem);margin:.2rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0;font-size:.97rem}
+.kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.5px}
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--muted);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(232,74,95,.28)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem}
+.search-box input{border:0;outline:0;font-size:.88rem;width:11rem;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:700}
+/* Works grid */
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(232,74,95,.35)}
+.work-card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e9ecf5}
+.work-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work-card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,36,48,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.work-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.work-body h3{font-size:1.03rem;margin:0;line-height:1.45}
+.work-body p{margin:0;color:var(--muted);font-size:.86rem;flex:1}
+.work-meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--muted);flex-wrap:wrap}
+.tag{background:#eef2fa;color:#3e5270;padding:.12rem .5rem;border-radius:6px;font-size:.72rem;font-weight:600}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.5rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.78rem;color:var(--muted);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.fav-btn.faved{background:#eef7ff;border-color:var(--accent);color:var(--accent);font-weight:700}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+/* Process */
+.process-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem}
+.process-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;transition:transform .2s,box-shadow .2s}
+.process-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.process-item .num{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:900;margin-bottom:.7rem;
+}
+.process-item h3{font-size:1.02rem;margin:0 0 .4rem}
+.process-item p{font-size:.87rem;color:var(--muted);margin:0}
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.45rem,2.6vw,1.95rem);line-height:1.3;margin:.2rem 0 .8rem}
+.split p{color:var(--muted);margin:0 0 .9rem;font-size:.95rem}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:var(--ink)}
+.check-list li::before{
+  content:"✓";flex:0 0 20px;height:20px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);font-size:.72rem;font-weight:900;display:grid;place-items:center;margin-top:.15rem;
+}
+/* News / articles */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:transform .2s,box-shadow .2s}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.news-card time{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.5px}
+.news-card h3{font-size:1rem;margin:.45rem 0 .5rem;line-height:1.5}
+.news-card p{font-size:.86rem;color:var(--muted);margin:0 0 .8rem}
+.link-more{font-size:.84rem;font-weight:700;color:var(--brand-dark);display:inline-flex;gap:.3rem;align-items:center}
+.link-more:hover{text-decoration:underline}
+/* Quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.quote-card{background:linear-gradient(160deg,#ffffff,#f7f9ff);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.quote-card p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink)}
+.quote-person{display:flex;align-items:center;gap:.65rem}
+.quote-person img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.quote-person strong{font-size:.86rem;display:block}
+.quote-person span{font-size:.76rem;color:var(--muted)}
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-size:.96rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .icon{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--muted);font-size:.9rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#ff8a5c);
+  border-radius:22px;color:#fff;padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 18px 40px rgba(232,74,95,.28);
+}
+.cta-band h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .6rem}
+.cta-band p{margin:0 auto 1.3rem;max-width:36rem;font-size:.95rem;opacity:.95}
+.cta-band .btn-white{background:#fff;color:var(--brand-dark);font-weight:800}
+.cta-band .btn-white:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.18)}
+/* Footer */
+.site-footer{background:#1c2130;color:#c3c9d8;padding:2.8rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer p{font-size:.85rem;margin:0 0 .7rem;line-height:1.8}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-links a{font-size:.85rem;color:#c3c9d8;transition:color .2s}
+.footer-links a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.78rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#98a0b3}
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,18px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.85rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:120;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,28,38,.55);display:grid;place-items:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .25s;z-index:130;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-hover);transform:translateY(12px);transition:transform .25s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal p{font-size:.9rem;color:var(--muted);margin:0 0 1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+/* Back to top */
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:900;box-shadow:0 10px 24px rgba(232,74,95,.4);
+  opacity:0;pointer-events:none;transition:all .25s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 3rem}
+  .hero-visual{order:-1}
+  .floating-card{right:12px;bottom:-16px}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    display:none;flex-direction:column;align-items:stretch;gap:.15rem;
+    width:100%;margin:0 0 .6rem;padding:.4rem;background:var(--brand-soft);border-radius:12px;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.55rem .7rem}
+  .search-box{margin-left:0;width:100%}
+  .filter-bar{gap:.45rem}
+  .search-box input{width:100%}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{padding:1.8rem 1.2rem}
+  .hero-stats{gap:1rem}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .footer-grid{grid-template-columns:1fr}
+  .works-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="豆传媒视频 首页">
+      <span class="logo-mark" aria-hidden="true">豆</span>
+      <span>豆传媒视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#works">代表作品</a>
+      <a href="#process">制作流程</a>
+      <a href="#studio">创作理念</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">豆传媒视频 · 原创影像与短剧厂牌</span>
+        <h1>豆传媒视频：让每一个好故事<span class="hl">被看见</span></h1>
+        <p class="lead">豆传媒视频专注于短剧内容策划、原创影像制作与多平台发行，从剧本打磨到成片上线形成完整闭环。我们以稳定产能和清晰审美，为观众提供有温度、有节奏、有记忆点的视频作品，也为品牌与创作者提供可靠的合作方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看代表作品</a>
+          <a class="btn btn-ghost" href="#contact">提交合作需求</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>180+</strong><span>已上线短剧作品</span></div>
+          <div class="stat"><strong>32</strong><span>合作创作团队</span></div>
+          <div class="stat"><strong>96%</strong><span>项目按期交付率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/doumedia-hero/900/675" alt="豆传媒视频拍摄现场，摄影机正在记录演员表演" loading="eager" width="900" height="675">
+        <div class="floating-card"><span class="dot" aria-hidden="true"></span>当前在制项目 7 部</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">WORK COLLECTION</span>
+        <h2 id="works-title">豆传媒视频代表作品</h2>
+        <p>按题材筛选豆传媒视频的短剧与原创影像项目，点击点赞或收藏查看实时状态。每个项目都经过选题评估、剧本会审与成片质检，保证内容表达与制作水准一致。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="短剧">都市短剧</button>
+        <button class="filter-btn" data-filter="纪录片">纪实影像</button>
+        <button class="filter-btn" data-filter="品牌">品牌短片</button>
+        <button class="filter-btn" data-filter="动画">动画实验</button>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-999px">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="输入作品名称或题材">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-cat="短剧" data-title="晚风里的三十天">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/doumedia-01/640/400" alt="都市短剧《晚风里的三十天》剧照，两位主角在傍晚街头对话" loading="lazy" width="640" height="400">
+            <span class="badge">都市短剧</span>
+          </div>
+          <div class="work-body">
+            <h3>晚风里的三十天</h3>
+            <p>以城市租住生活为背景的十二集短剧，用轻快节奏讲透陌生人之间的信任与体面。豆传媒视频负责剧本统筹与全程制作。</p>
+            <div class="work-meta"><span class="tag">12集</span><span class="tag">轻喜剧</span><span>2026</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-base="126">♥ 点赞 <span class="num">126</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="纪录片" data-title="街角唱片行">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/doumedia-02/640/400" alt="纪实影像《街角唱片行》画面，老唱片店内景与陈列架" loading="lazy" width="640" height="400">
+            <span class="badge">纪实影像</span>
+          </div>
+          <div class="work-body">
+            <h3>街角唱片行</h3>
+            <p>一间开了二十年的唱片店，店主与常客的日常被记录成四十分钟的纪实影像，声音设计与环境采集同步完成。</p>
+            <div class="work-meta"><span class="tag">纪实</span><span class="tag">人物</span><span>2025</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-base="88">♥ 点赞 <span class="num">88</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="品牌" data-title="一杯咖啡的第一百次试验">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/doumedia-03/640/400" alt="品牌短片《一杯咖啡的第一百次试验》拍摄画面，手冲咖啡特写" loading="lazy" width="640" height="400">
+            <span class="badge">品牌短片</span>
+          </div>
+          <div class="work-body">
+            <h3>一杯咖啡的第一百次试验</h3>
+            <p>围绕咖啡豆烘焙流程的品牌叙事短片，用三个段落展示研发、出品与门店服务，兼顾产品信息与情绪表达。</p>
+            <div class="work-meta"><span class="tag">品牌</span><span class="tag">90秒</span><span>2026</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-base="143">♥ 点赞 <span class="num">143</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="动画" data-title="纸鹤飞行日志">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/doumedia-04/640/400" alt="动画实验《纸鹤飞行日志》剧照，彩色纸鹤在天空飞行" loading="lazy" width="640" height="400">
+            <span class="badge">动画实验</span>
+          </div>
+          <div class="work-body">
+            <h3>纸鹤飞行日志</h3>
+            <p>手绘与二维动画混合的实验短片，以纸鹤的视角穿越四季，讲述关于出发与返回的小故事。</p>
+            <div class="work-meta"><span class="tag">动画</span><span class="tag">手绘</span><span>2025</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-base="71">♥ 点赞 <span class="num">71</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="短剧" data-title="合租屋的秘密">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/doumedia-05/640/400" alt="都市短剧《合租屋的秘密》剧照，客厅场景与人物对峙" loading="lazy" width="640" height="400">
+            <span class="badge">都市短剧</span>
+          </div>
+          <div class="work-body">
+            <h3>合租屋的秘密</h3>
+            <p>竖屏短剧形式，每集三分钟，围绕合租生活中的误会与和解展开，适合移动端连续观看与话题传播。</p>
+            <div class="work-meta"><span class="tag">20集</span><span class="tag">竖屏</span><span>2026</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-base="215">♥ 点赞 <span class="num">215</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="品牌" data-title="山野民宿的一天">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/doumedia-06/640/400" alt="品牌短片《山野民宿的一天》拍摄画面，山间民宿清晨景色" loading="lazy" width="640" height="400">
+            <span class="badge">品牌短片</span>
+          </div>
+          <div class="work-body">
+            <h3>山野民宿的一天</h3>
+            <p>从日出到夜灯，用时间线结构呈现民宿的空间与服务细节，镜头克制、色调统一，突出自然光质感。</p>
+            <div class="work-meta"><span class="tag">品牌</span><span class="tag">自然光</span><span>2025</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-base="97">♥ 点赞 <span class="num">97</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="纪录片" data-title="凌晨四点的菜市场">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/doumedia-07/640/400" alt="纪实影像《凌晨四点的菜市场》画面，摊主整理货品" loading="lazy" width="640" height="400">
+            <span class="badge">纪实影像</span>
+          </div>
+          <div class="work-body">
+            <h3>凌晨四点的菜市场</h3>
+            <p>记录城市夜间经济的一角，跟拍三位摊主的工作流程，用现场声与长镜头保留真实节奏。</p>
+            <div class="work-meta"><span class="tag">纪实</span><span class="tag">长镜头</span><span>2026</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-base="64">♥ 点赞 <span class="num">64</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="动画" data-title="会发光的邮筒">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/doumedia-08/640/400" alt="动画实验《会发光的邮筒》画面，夜晚街边的绿色邮筒" loading="lazy" width="640" height="400">
+            <span class="badge">动画实验</span>
+          </div>
+          <div class="work-body">
+            <h3>会发光的邮筒</h3>
+            <p>以城市传说为灵感的短篇动画，配合手绘背景与细腻音效，展现豆传媒视频在动画方向的内容试水。</p>
+            <div class="work-meta"><span class="tag">动画</span><span class="tag">短篇</span><span>2025</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-base="53">♥ 点赞 <span class="num">53</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的作品，试试更换关键词或选择其他题材。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">HOW WE WORK</span>
+        <h2 id="process-title">豆传媒视频的五步制作流程</h2>
+        <p>稳定的流程是内容质量的底盘。豆传媒视频把每个项目拆成五个可控环节，保证创意被完整执行，也保证预算与周期透明可预期。</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-item">
+          <div class="num">01</div>
+          <h3>选题与定位</h3>
+          <p>结合平台分发特征确定题材、时长与受众，输出一页式项目定位书，明确故事核心与传播目标。</p>
+        </div>
+        <div class="process-item">
+          <div class="num">02</div>
+          <h3>剧本与分镜</h3>
+          <p>剧本经过三轮会审，分镜同步标注镜头语言与调度要点，提前发现节奏与逻辑问题。</p>
+        </div>
+        <div class="process-item">
+          <div class="num">03</div>
+          <h3>筹备与选角</h3>
+          <p>完成场地勘景、道具清单、演员试镜与拍摄日程排布，确保现场执行不返工。</p>
+        </div>
+        <div class="process-item">
+          <div class="num">04</div>
+          <h3>拍摄与录音</h3>
+          <p>双机位拍摄配合独立录音，现场执行导演与摄影指导共同把关画面与表演细节。</p>
+        </div>
+        <div class="process-item">
+          <div class="num">05</div>
+          <h3>后期与发行</h3>
+          <p>剪辑、调色、混音与字幕规范统一，成片经质检后按计划投放多平台并回收数据反馈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio" aria-labelledby="studio-title">
+    <div class="container split">
+      <div>
+        <span class="kicker">ABOUT STUDIO</span>
+        <h2 id="studio-title">豆传媒视频的创作理念：克制、真实、有回声</h2>
+        <p>豆传媒视频成立于内容需求快速增长的那几年，我们始终相信影像的价值不在信息密度，而在情绪是否被准确传递。无论是三分钟的竖屏短剧，还是四十分钟的纪实影像，我们都坚持先讲清楚人物，再谈技巧。</p>
+        <p>团队配置涵盖策划、编剧、制片、摄影、剪辑与声音六个环节，日常以项目制协作。每个项目立项前都会进行风险评估，拍摄期间保持每日素材回看，后期阶段设置两轮内部审片。</p>
+        <ul class="check-list">
+          <li>原创剧本优先，避免同质化题材的重复消耗</li>
+          <li>现场执行标准化清单，压缩沟通成本与等待时间</li>
+          <li>成片多版本适配，横屏与竖屏素材同步规划</li>
+          <li>数据复盘机制，成片上线后七天输出传播分析</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://picsum.photos/seed/doumedia-studio/800/550" alt="豆传媒视频剪辑室内，团队成员正在回看素材并讨论剪辑方案" loading="lazy" width="800" height="550">
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">NEWS &amp; NOTES</span>
+        <h2 id="news-title">豆传媒视频近期动态</h2>
+        <p>制作进度、片单发布与创作经验分享，持续更新豆传媒视频的最新动向，方便合作方与观众了解项目节奏。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-11-24">2026年11月24日</time>
+          <h3>冬季片单公布：四部短剧进入拍摄阶段</h3>
+          <p>豆传媒视频公布冬季片单，包含两部都市短剧与两部纪实短片，预计在明年春季前完成全部后期与上线安排。</p>
+          <a class="link-more" href="#contact">了解合作方式 →</a>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-08">2026年11月8日</time>
+          <h3>竖屏短剧构图工作坊顺利完成</h3>
+          <p>三十余位创作者参与豆传媒视频组织的竖屏叙事工作坊，围绕安全区构图与三分钟节奏展开实拍演练。</p>
+          <a class="link-more" href="#process">查看制作流程 →</a>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-19">2026年10月19日</time>
+          <h3>品牌短片《山野民宿的一天》完成调色</h3>
+          <p>该项目以自然光为主线，调色阶段重点还原木质与麻布的质感，成片已在多个品牌渠道陆续投放。</p>
+          <a class="link-more" href="#works">查看作品列表 →</a>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-09-30">2026年9月30日</time>
+          <h3>豆传媒视频启用新一批移动端发布标准</h3>
+          <p>针对不同平台的比例与码率要求，统一输出规范，减少二次转码造成的画质损失与字幕错位问题。</p>
+          <a class="link-more" href="#faq">常见问题解答 →</a>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-09-12">2026年9月12日</time>
+          <h3>纪实项目《凌晨四点的菜市场》开放点映</h3>
+          <p>该片在小范围点映中获得不少关于现场声处理的反馈，团队据此调整了混音层次并完成终版定剪。</p>
+          <a class="link-more" href="#works">查看纪实影像 →</a>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-08-21">2026年8月21日</time>
+          <h3>动画方向的两次小型实验已进入收尾</h3>
+          <p>手绘与二维动画的混合流程需要更多人力协调，豆传媒视频正在总结一套适合小团队的动画短片生产方法。</p>
+          <a class="link-more" href="#studio">了解创作理念 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">VOICES</span>
+        <h2 id="voices-title">合作方与观众的反馈</h2>
+        <p>来自品牌客户、独立创作者与普通观众的真实评价，帮助我们持续修正豆传媒视频的制作标准。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote-card">
+          <p>“豆传媒视频在品牌短片的脚本阶段就给了我们很多可执行的建议，拍摄当天现场非常有序，成片的质感比预期更统一。”</p>
+          <div class="quote-person">
+            <img src="https://picsum.photos/seed/doumedia-p1/120/120" alt="品牌市场负责人林先生的头像" loading="lazy" width="120" height="120">
+            <div><strong>林先生</strong><span>消费品牌市场负责人</span></div>
+          </div>
+        </div>
+        <div class="quote-card">
+          <p>“作为独立编剧，我和豆传媒视频合作过两次短剧，他们的会审流程很细，能帮我把情绪铺垫不充分的地方补上。”</p>
+          <div class="quote-person">
+            <img src="https://picsum.photos/seed/doumedia-p2/120/120" alt="独立编剧苏女士的头像" loading="lazy" width="120" height="120">
+            <div><strong>苏女士</strong><span>独立编剧</span></div>
+          </div>
+        </div>
+        <div class="quote-card">
+          <p>“看《晚风里的三十天》的时候会被一些小细节打动，节奏很舒服，不像常见的快消费短剧，所以愿意一集集看完。”</p>
+          <div class="quote-person">
+            <img src="https://picsum.photos/seed/doumedia-p3/120/120" alt="观众周同学的头像" loading="lazy" width="120" height="120">
+            <div><strong>周同学</strong><span>移动端观众</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于豆传媒视频的常见问题</h2>
+        <p>整理合作方最关心的问题，帮助你在提交需求前快速了解豆传媒视频的合作方式与边界。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">豆传媒视频接受哪些类型的项目合作？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前主要承接都市短剧、纪实影像、品牌短片与动画实验四类项目，也支持在已有项目中进行剧本、拍摄或后期单环节协作。提交需求时说明题材、时长、预算区间与期望上线时间，便于我们快速评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个短剧项目通常需要多长时间完成？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>以十二集、每集三分钟的竖屏短剧为例，从立项到成片上线通常需要八到十二周。剧本与分镜约三周，筹备与拍摄约三周，后期与审核约三到四周，具体周期会随场景数量与演员档期浮动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">豆传媒视频如何保证成片质量？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们在关键节点设置三轮审核：剧本会审、粗剪回看与终版质检。每轮审核都会形成书面修改意见并落实到责任人，拍摄现场同时保留素材备份与声音独立录音，降低后期返工概率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以只委托后期制作或配音混音吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。豆传媒视频的后期团队可以独立承接剪辑、调色、字幕与混音工作，也支持在外部拍摄团队完成素材后进行整合。需要提供原始素材规格、参考样片与预计成片时长，我们会在评估后给出工期与报价。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品发布后的数据表现会反馈给合作方吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会在上线后第七天提供一份传播复盘，包含完播率、互动数据与评论关键词梳理，用于后续选题与制作优化。该复盘不涉及平台内部算法细节，仅呈现可公开的账号后台数据。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="contact-title">有故事想拍？和豆传媒视频聊聊</h2>
+        <p>无论你是品牌方、编剧、导演还是想要尝试影像表达的创作者，都欢迎提交项目想法。我们会在两个工作日内回复初步评估意见。</p>
+        <div class="hero-actions" style="justify-content:center;margin:0">
+          <button class="btn btn-white" type="button" id="openModal">提交项目需求</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>豆传媒视频</h3>
+        <p>豆传媒视频是一支专注原创影像与短剧内容的制作团队，提供从策划到上线的完整服务。</p>
+        <p>我们相信稳定的流程与克制的表达，是内容长久被记住的前提。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul class="footer-links">
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#studio">创作理念</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作服务</h3>
+        <ul class="footer-links">
+          <li><a href="#contact">项目需求提交</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#works">短片定制</a></li>
+          <li><a href="#process">后期协作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@doumedia.example">hello@doumedia.example</a></li>
+          <li>工作日 10:00 - 19:00</li>
+          <li>邮件回复周期 2 个工作日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆传媒视频 版权所有</span>
+      <span>本站内容为品牌展示用途 · 豆传媒视频</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提交项目需求</h3>
+    <p>填写你的项目类型与期望时间，豆传媒视频会在两个工作日内给出初步评估。此入口为前端演示，不会真正发送数据。</p>
+    <label for="projType" style="font-size:.85rem;font-weight:700;display:block;margin-bottom:.35rem">项目类型</label>
+    <input id="projType" type="text" placeholder="例如：都市短剧 / 品牌短片" style="width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem;margin-bottom:1rem">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="closeModal">暂不提交</button>
+      <button class="btn btn-primary" type="button" id="confirmModal">确认提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#organization",
+      "name":"豆传媒视频",
+      "alternateName":"DouMedia Video",
+      "url":"https://example.com/",
+      "description":"豆传媒视频是专注短剧与原创影像的制作发布平台。",
+      "email":"hello@doumedia.example"
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "url":"https://example.com/",
+      "name":"豆传媒视频",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://example.com/#organization"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"豆传媒视频接受哪些类型的项目合作？","acceptedAnswer":{"@type":"Answer","text":"目前主要承接都市短剧、纪实影像、品牌短片与动画实验四类项目，也支持单环节协作。"}},
+        {"@type":"Question","name":"一个短剧项目通常需要多长时间完成？","acceptedAnswer":{"@type":"Answer","text":"以十二集、每集三分钟为例，通常需要八到十二周完成。"}},
+        {"@type":"Question","name":"豆传媒视频如何保证成片质量？","acceptedAnswer":{"@type":"Answer","text":"设置剧本会审、粗剪回看与终版质检三轮审核，并形成书面修改意见。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var grid = document.getElementById('worksGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.work-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('workSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = kw === '' || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  document.querySelectorAll('.filter-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.filter-btn').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      var count = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(count ? '找到 ' + count + ' 部相关作品' : '没有匹配的作品');
+    } else {
+      showToast('已显示全部作品');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); document.getElementById('searchBtn').click(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var base = parseInt(like.getAttribute('data-base'), 10) || 0;
+      var numEl = like.querySelector('.num');
+      var liked = like.classList.toggle('liked');
+      var cur = parseInt(numEl.textContent, 10) || base;
+      numEl.textContent = liked ? cur + 1 : Math.max(base, cur - 1);
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var faved = fav.classList.toggle('faved');
+      fav.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){ modalMask.classList.add('show'); modalMask.setAttribute('aria-hidden','false'); }
+  function closeModal(){ modalMask.classList.remove('show'); modalMask.setAttribute('aria-hidden','true'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('confirmModal').addEventListener('click', function(){
+    var type = document.getElementById('projType').value.trim();
+    closeModal();
+    showToast(type ? '已收到「' + type + '」需求，感谢联系' : '已收到需求，感谢联系');
+  });
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+          </html>
